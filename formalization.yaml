@@ -15,7 +15,7 @@ project:
 sources:
   - title: "Closed labelings of cycles: the last case (https://github.com/BIOSxDELIRIUM/records-and-proofs/tree/main/closed-cycles)"
     type: "original-proof"
-    relationship: "formalizes"
+    relationship: "other"
     note: "The formal search uses the symmetric differences of edges instead of the rotations and reflections of the text."
   - title: "On closed cycles in GF(2^d)"
     authors: ["R. E. Jamison", "D. Zheng"]
