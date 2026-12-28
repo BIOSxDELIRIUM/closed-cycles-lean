@@ -4,8 +4,7 @@ A closed labeling of the cycle C_n gives distinct elements of GF(2^d) to its ver
 
 The proof was found and formalised by Claude Opus 5.6 for the BIOS × Delirium Research Lab; Ernest Fadeev is responsible for this repository. No mathematician has refereed the result.
 
-Lean v4.36.0, Mathlib v4.36.0. No `sorry`, no new axioms, no `native_decide`. The statement is in `Challenge.lean`, the proof in
-`Solution.lean` and `ClosedCycles/`.
+Lean v4.36.0, Mathlib v4.36.0. Zero `sorry`, zero custom axioms, and zero `native_decide` in `Solution.lean` and all proof modules (`ClosedCycles/`). `Challenge.lean` is the Lean `comparator` problem-statement stub and intentionally contains `sorry`; it is never imported by `Solution.lean` or `tools/Axioms.lean`.
 
     lake exe cache get
     lake build                           # two minutes on four threads
