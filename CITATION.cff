@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these Lean 4 formal proofs or verification artifacts, please cite this repository."
+title: "Closed Cycles in Lean 4: Machine-Checked Proof that C_14 Has No Closed Labeling"
+type: software
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - name: "BIOS × Delirium Research Lab"
+    alias: "BIOSxDELIRIUM"
+repository-code: "https://github.com/BIOSxDELIRIUM/closed-cycles-lean"
+abstract: "Lean 4.36.0 machine-checked proof that the 14-vertex cycle C_14 has no closed labeling (resolving the open case of Jamison and Zheng, 1992), with zero sorry and standard axioms only."
+keywords:
+  - Lean 4
+  - formal verification
+  - graph theory
+  - closed labeling
